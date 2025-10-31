@@ -1,0 +1,2399 @@
+<Resource>
+<String>
+<Item>
+<ID>ID_STRING_NONE</ID>
+<CN>无</CN>
+<EN>None</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONVEYOR_CTRL</ID>
+<CN>传送带控制</CN>
+<EN>Conveyor Ctrl</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_UOVER_I</ID>
+<CN>一段母线过压</CN>
+<EN>MLine UOver I</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_ULESS_I</ID>
+<CN>一段PT失压</CN>
+<EN>PT ULess I</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_EARTHING_I</ID>
+<CN>一段母线接地</CN>
+<EN>MLine Earthing I</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_PTDX_I</ID>
+<CN>一段PT断线</CN>
+<EN>PT Break I</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_KZHLDX_I</ID>
+<CN>控制回路断线1</CN>
+<EN>Ctrl.Cirut.Break I</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_UOVER_II</ID>
+<CN>二段母线过压</CN>
+<EN>MLine UOver II</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_ULESS_II</ID>
+<CN>二段PT失压</CN>
+<EN>PT ULess II</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_EARTHING_II</ID>
+<CN>二段母线接地</CN>
+<EN>MLine Earthing II</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_PTDX_II</ID>
+<CN>二段PT断线</CN>
+<EN>PT Break II</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MLINE_KZHLDX_II</ID>
+<CN>控制回路断线2</CN>
+<EN>Ctrl.Cirut.Break II</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UOOVERCUT</ID>
+<CN>零序过压保护</CN>
+<EN>Over 3U0</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICUT_I</ID>
+<CN>非电量1保护</CN>
+<EN>Un-power1 Prot.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICUT_II</ID>
+<CN>非电量2保护</CN>
+<EN>Un-power2 Prot.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICUT_III</ID>
+<CN>非电量3保护</CN>
+<EN>Un-power3 Prot.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICUT_IV</ID>
+<CN>非电量4保护</CN>
+<EN>Un-power4 Prot.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_KZCUT</ID>
+<CN>控制回路断线</CN>
+<EN>CTRL Circuit Breaken</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_PAIR</ID>
+<CN>自动并列</CN>
+<EN>PT Pair.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_SPLIT</ID>
+<CN>手动解列</CN>
+<EN>PT Split.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_SDPAIR</ID>
+<CN>手动并列</CN>
+<EN>SDPT Pair.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ELSE</ID>
+<CN>参数设置</CN>
+<EN>Others</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_EXIT</ID>
+<CN>退出</CN>
+<EN>Exit</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_WARNING</ID>
+<CN>投信</CN>
+<EN>Alarm  Enable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_TRIP</ID>
+<CN>投跳</CN>
+<EN>Trip  Enable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_DEVOTE</ID>
+<CN>投入</CN>
+<EN>Enable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_AUTO</ID>
+<CN>自动</CN>
+<EN>Auto</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_MANUAL</ID>
+<CN>手动</CN>
+<EN>Manual</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONVEYOR_CTRL_MODE</ID>
+<CN>控制方式</CN>
+<EN>Ctrl. Mode</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONVEYOR_PRODUCTION_NUM</ID>
+<CN>允许物品数量</CN>
+<EN>Prod. Num.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACTMODE</ID>
+<CN>动作方式</CN>
+<EN>Action Type</EN>
+</Item>
+<Item>
+<ID>ID_STRING_I_VALUE</ID>
+<CN>电流定值</CN>
+<EN>I Setting </EN>
+</Item>
+<Item>
+<ID>ID_STRING_V0_VALUE</ID>
+<CN>3U0电压定值</CN>
+<EN>3U0 Setting</EN>
+</Item>
+<Item>
+<ID>ID_STRING_V_VALUE</ID>
+<CN>电压定值</CN>
+<EN>U Setting </EN>
+</Item>
+<Item>
+<ID>ID_STRING_TIME_VALUE</ID>
+<CN>整定时间</CN>
+<EN>T Setting </EN>
+</Item>
+<Item>
+<ID>ID_STRING_PTDX_LOCKON</ID>
+<CN>PTDX闭锁方式</CN>
+<EN>PTDX  Latched </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SWITCH1_LOCKON</ID>
+<CN>DI1闭锁方式</CN>
+<EN>Switch1 Latched</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RATEDI</ID>
+<CN>额定电流</CN>
+<EN>Rated Current </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SWITCHOVERTIME</ID>
+<CN>开关合跳超时</CN>
+<EN>Switch Overtime</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI1</ID>
+<CN>开入1</CN>
+<EN>KI1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI2</ID>
+<CN>开入2</CN>
+<EN>KI2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI3</ID>
+<CN>开入3</CN>
+<EN>KI3</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI4</ID>
+<CN>开入4</CN>
+<EN>KI4</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI5</ID>
+<CN>开入5</CN>
+<EN>KI5</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI6</ID>
+<CN>开入6</CN>
+<EN>KI6</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI7</ID>
+<CN>开入7</CN>
+<EN>KI7</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI8</ID>
+<CN>开入8</CN>
+<EN>KI8</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI9</ID>
+<CN>开入9</CN>
+<EN>DI9</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI10</ID>
+<CN>开入10</CN>
+<EN>DI10</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI11</ID>
+<CN>开入11</CN>
+<EN>DI11</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI12</ID>
+<CN>开入12</CN>
+<EN>DI12</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI13</ID>
+<CN>开入13</CN>
+<EN>DI13</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI14</ID>
+<CN>开入14</CN>
+<EN>DI14</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI15</ID>
+<CN>开入15</CN>
+<EN>DI15</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_DI16</ID>
+<CN>开入16</CN>
+<EN>DI16</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_TRIPPOS1</ID>
+<CN>跳位1节点</CN>
+<EN>Tirp1 Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_CLOSEPOS1</ID>
+<CN>合位1节点</CN>
+<EN>Close1 Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_TRIPPOS2</ID>
+<CN>跳位2节点</CN>
+<EN>Tirp2 Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_CLOSEPOS2</ID>
+<CN>合位3节点</CN>
+<EN>Close2 Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_RESET</ID>
+<CN>复归</CN>
+<EN>Revert</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_YF</ID>
+<CN>远方</CN>
+<EN>Remote</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_CHECK_IN</ID>
+<CN>入口检测</CN>
+<EN>Check In</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_CHECK_OUT</ID>
+<CN>出口检测</CN>
+<EN>Check Out</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_CHECK_PRODUTION</ID>
+<CN>物品检测</CN>
+<EN>Check Production</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SCWZ</ID>
+<CN>手车位置</CN>
+<EN>S.C.Location</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SC_WORK_POS_I</ID>
+<CN>手车工作位置1</CN>
+<EN>S.C.Pos.1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SC_WORK_POS_II</ID>
+<CN>手车工作位置2</CN>
+<EN>S.C.Pos.2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SWITCH1</ID>
+<CN>非电量1</CN>
+<EN>UnPower 1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SWITCH2</ID>
+<CN>非电量2</CN>
+<EN>UnPower 2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SWITCH3</ID>
+<CN>非电量3</CN>
+<EN>UnPower 3</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_SWITCH4</ID>
+<CN>非电量4</CN>
+<EN>UnPower 4</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_WORK_PT1</ID>
+<CN>1#PT工作位置</CN>
+<EN>1#PT Work</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_WORK_PT2</ID>
+<CN>2#PT工作位置</CN>
+<EN>2#PT Work</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_PT_CAN_PAIR</ID>
+<CN>并列允许</CN>
+<EN>Enable Pair</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_WORK_MLKGWZ</ID>
+<CN>母联开关位置</CN>
+<EN>MLKGWZ</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_BAK</ID>
+<CN>备用开入</CN>
+<EN>DI BAK</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_PULSE2</ID>
+<CN>电度脉冲2</CN>
+<EN>Impulse 2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_PULSE1</ID>
+<CN>电度脉冲1</CN>
+<EN>Impulse 1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_FD_SWITCH_POS</ID>
+<CN>分段开关位置</CN>
+<EN>FD.Switch</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DICONFIG_24V</ID>
+<CN>24V电源监视</CN>
+<EN>24 Power Monitor</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UNDEFINED</ID>
+<CN>未定义</CN>
+<EN>Undefine</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEFAULT</ID>
+<CN>缺省定义</CN>
+<EN>Default</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PROT_TRIP</ID>
+<CN>保护跳闸</CN>
+<EN>Prot. Trip</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_REMOTE_TRIP</ID>
+<CN>遥控跳闸</CN>
+<EN>Remote Trip</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_REMOTE_CLOSE</ID>
+<CN>遥控合闸</CN>
+<EN>Remote Close</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_PROT_WARN_SIGNAL</ID>
+<CN>告警信号</CN>
+<EN>Warn.Signal</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_FAULT</ID>
+<CN>故障输出</CN>
+<EN>Fault Signal</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_SELFTEST</ID>
+<CN>装置故障</CN>
+<EN>Device Fault </EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_SIGNALTRIP</ID>
+<CN>故障跳闸</CN>
+<EN>Fault Trip</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_SIGNALWARNING</ID>
+<CN>故障告警</CN>
+<EN>Fault Alarm</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PROT_ACT_SIGNAL</ID>
+<CN>保护动作信号</CN>
+<EN>Prot.Act.Signal</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PROT_QD</ID>
+<CN>保护启动</CN>
+<EN>Prot.Start</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_BAK</ID>
+<CN>备用开出</CN>
+<EN>DO BAK</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR1</ID>
+<CN>传送带开关</CN>
+<EN>Conveyer Ctrl.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR2</ID>
+<CN>机械臂开关</CN>
+<EN>M.Arm Ctrl.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR3</ID>
+<CN>开出3</CN>
+<EN>DO3</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR4</ID>
+<CN>开出4</CN>
+<EN>DO4</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR5</ID>
+<CN>开出5</CN>
+<EN>DO5</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR6</ID>
+<CN>并列口6J</CN>
+<EN>PT Pair6</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR7</ID>
+<CN>并列口7J</CN>
+<EN>PT Pair7</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR8</ID>
+<CN>并列口8J</CN>
+<EN>PT Pair8</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_I_ULESS</ID>
+<CN>一母线失压</CN>
+<EN>MLine I ULess</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_I_EARTHING</ID>
+<CN>一母线接地</CN>
+<EN>MLine I Earthing</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_I_PTDX</ID>
+<CN>一母线断线</CN>
+<EN>MLine I PTDX</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_II_ULESS</ID>
+<CN>二母线失压</CN>
+<EN>MLine II ULess</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_II_EARTHING</ID>
+<CN>二母线接地</CN>
+<EN>MLine II Earthing</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_II_PTDX</ID>
+<CN>二母线断线</CN>
+<EN>MLine II PTDX</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_PT_PAIR</ID>
+<CN>PT并列出口</CN>
+<EN>PT Pair.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_PROT_TRIP_I</ID>
+<CN>一母线跳闸</CN>
+<EN>MLine I Trip</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DOCONFIG_MLINE_PROT_TRIP_II</ID>
+<CN>二母线跳闸</CN>
+<EN>MLine II Trip</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORUE</ID>
+<CN>额定电压等级</CN>
+<EN>Rated Voltige 
+Level</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORUE_100V</ID>
+<CN>100V</CN>
+<EN>100V</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORUE_380V</ID>
+<CN>57.7V</CN>
+<EN>57.7V</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORIE</ID>
+<CN>额定电流等级</CN>
+<EN>Rated Current 
+Lever</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORIE_1A</ID>
+<CN>1A</CN>
+<EN>1A</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MOTORIE_5A</ID>
+<CN>5A</CN>
+<EN>5A</EN>
+</Item>
+<Item>
+<ID>ID_STRING_HAVE</ID>
+<CN>有</CN>
+<EN>Have</EN>
+</Item>
+<Item>
+<ID>ID_STRING_HAVENOT</ID>
+<CN>无</CN>
+<EN>Non</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MODEL</ID>
+<CN>功能选配</CN>
+<EN>Fuction Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MODEL_P</ID>
+<CN>电能脉冲</CN>
+<EN>Energy Impulse </EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_MODEL_A</ID>
+<CN>4~20ma输出</CN>
+<EN>4-20mA Output</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_DIDOCONFIG</ID>
+<CN>开入开出定义</CN>
+<EN>DI/DO Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_DIDOCONFIG_DEFAULT</ID>
+<CN>缺省定义</CN>
+<EN>Define</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_DIDOCONFIG_PREDEFINE</ID>
+<CN>预定义</CN>
+<EN>Predefine</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_DIDOCONFIG_CUSTOM</ID>
+<CN>自定义</CN>
+<EN>Selfdefine</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_BREAKERPOS</ID>
+<CN>开关位置判断</CN>
+<EN>Judge  switch STA.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_BREAKERPOS_NONE</ID>
+<CN>不判</CN>
+<EN>Non</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_BREAKERPOS_BYTRIPPOS</ID>
+<CN>跳位判</CN>
+<EN>By Trip STA.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_BREAKERPOS_BYCLOSEPOS</ID>
+<CN>合位判</CN>
+<EN>By Close STA.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_BREAKERPOS_BYBOTHPOS</ID>
+<CN>合跳都判</CN>
+<EN>By Trip&amp;Close</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_U0MODE</ID>
+<CN>零序电压方式选择</CN>
+<EN>Zero U SEQ.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_I0MODE</ID>
+<CN>零序电流方式选择</CN>
+<EN>Zero I SEQ.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_I0MODE_SELF</ID>
+<CN>自产零序</CN>
+<EN>Calc Zero</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DM_I0MODE_OUT</ID>
+<CN>外接零序</CN>
+<EN>Out Zero</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ENABLE</ID>
+<CN>允许</CN>
+<EN>Enable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DISABLE</ID>
+<CN>禁止</CN>
+<EN>Disable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PASSWORD</ID>
+<CN>用户密码</CN>
+<EN>Passward</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT</ID>
+<CN>CT变比</CN>
+<EN>Factor Ie</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PT</ID>
+<CN>PT变比</CN>
+<EN>Factorr Ue</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT0</ID>
+<CN>零序CT变比</CN>
+<EN>Factor Zero SEQ. IE</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PT0</ID>
+<CN>零序PT变比</CN>
+<EN>Factor Zero SEQ.UE</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT_ONE</ID>
+<CN>一次侧额定电流</CN>
+<EN>Ie1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT_TWO</ID>
+<CN>二次侧额定电流</CN>
+<EN>Ie2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT0_ONE</ID>
+<CN>一次侧额定电流</CN>
+<EN>I0e1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_CT0_TWO</ID>
+<CN>二次侧额定电流</CN>
+<EN>I0e2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PT_ONE</ID>
+<CN>一次侧额定电压</CN>
+<EN>Ue1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PT_TWO</ID>
+<CN>二次侧额定电压</CN>
+<EN>Ue2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_DIGITALTIME</ID>
+<CN>去抖时间</CN>
+<EN>DI Filter Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM</ID>
+<CN>通信选择</CN>
+<EN>Field Bus Type</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_OUTPUTI1</ID>
+<CN>4~20mA输出</CN>
+<EN>4-20mA Output</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_OUTPUTI_MUL1</ID>
+<CN>输出倍数</CN>
+<EN>AO Ratio</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_485</ID>
+<CN>485</CN>
+<EN>RS485</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_CAN</ID>
+<CN>CAN</CN>
+<EN>CAN</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMMPORT</ID>
+<CN>通讯%d配置</CN>
+<EN>COM%d Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_PROTOCOL</ID>
+<CN>通讯协议</CN>
+<EN>COM Protocol</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_ADDRESS</ID>
+<CN>通讯地址</CN>
+<EN>COM Address</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE</ID>
+<CN>波特率</CN>
+<EN>Baud Rate </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_RCVADDR</ID>
+<CN>目的地址(CAN)</CN>
+<EN> </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_LANGUAGE</ID>
+<CN>语言选择</CN>
+<EN>Language</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_LANGUAGE_CN</ID>
+<CN>中文</CN>
+<EN>Chinese</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_LANGUAGE_EN</ID>
+<CN>English</CN>
+<EN>English</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_PROTOCOL_GY</ID>
+<CN>GY 1.0</CN>
+<EN>GY 1.0</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_PROTOCOL_MODBUS</ID>
+<CN>MODBUS</CN>
+<EN>MODBUS</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_4800</ID>
+<CN>485 - 4800</CN>
+<EN>485 - 4800</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_9600</ID>
+<CN>485 - 9600</CN>
+<EN>485 - 9600</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_19200</ID>
+<CN>485 - 19200</CN>
+<EN>485 - 19200</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_38400</ID>
+<CN>485 - 38400</CN>
+<EN>485 - 38400</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_57600</ID>
+<CN>485 - 57600</CN>
+<EN>485 - 57600</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_115200</ID>
+<CN>485 - 115200</CN>
+<EN>485 - 115200</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_10K</ID>
+<CN>CAN - 10K</CN>
+<EN>CAN - 10K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_20K</ID>
+<CN>CAN - 20K</CN>
+<EN>CAN - 20K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_50K</ID>
+<CN>CAN - 50K</CN>
+<EN>CAN - 50K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_80K</ID>
+<CN>CAN - 80K</CN>
+<EN>CAN - 80K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_100K</ID>
+<CN>CAN - 100K</CN>
+<EN>CAN - 100K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_125K</ID>
+<CN>CAN - 125K</CN>
+<EN>CAN - 125K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_250K</ID>
+<CN>CAN - 250K</CN>
+<EN>CAN - 250K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_COMM_BAUDRATE_500K</ID>
+<CN>CAN - 500K</CN>
+<EN>CAN - 500K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PULSE1_PERWORD</ID>
+<CN>脉冲1每字脉冲数</CN>
+<EN>Pulse1 Per KWH</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_PULSE2_PERWORD</ID>
+<CN>脉冲2每字脉冲数</CN>
+<EN>Pulse2 Per KWH</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_POWER_CAL_METHOD</ID>
+<CN>功率计算方法</CN>
+<EN>Power Method</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_POWER_CAL_TWO</ID>
+<CN>两表法</CN>
+<EN>Two CT</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_POWER_CAL_THREE</ID>
+<CN>三表法</CN>
+<EN>Three CT</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SC_MAX_ENGEY</ID>
+<CN>电能最大值</CN>
+<EN>Max Power Value</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UA1</ID>
+<CN>Ua1</CN>
+<EN>Ua1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UB1</ID>
+<CN>Ub1</CN>
+<EN>Ub1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UC1</ID>
+<CN>Uc1</CN>
+<EN>Uc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_U01</ID>
+<CN>3U01</CN>
+<EN>3U01</EN>
+</Item>
+<Item>
+<ID>ID_STRING_U02</ID>
+<CN>3U02</CN>
+<EN>3U02</EN>
+</Item>
+<Item>
+<ID>ID_STRING_K1</ID>
+<CN>4~20ma K</CN>
+<EN>4~20ma K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_B1</ID>
+<CN>4~20ma B</CN>
+<EN>4~20ma B</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UAB1</ID>
+<CN>Uab1</CN>
+<EN>Uab1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UBC1</ID>
+<CN>Ubc1</CN>
+<EN>Ubc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UCA1</ID>
+<CN>Uca1</CN>
+<EN>Uca1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UAV1</ID>
+<CN>Uav1</CN>
+<EN>Uav1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UAV2</ID>
+<CN>Uav2</CN>
+<EN>Uav2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UA2</ID>
+<CN>Ua2</CN>
+<EN>Ua2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UB2</ID>
+<CN>Ub2</CN>
+<EN>Ub2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UC2</ID>
+<CN>Uc2</CN>
+<EN>Uc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UAB2</ID>
+<CN>Uab2</CN>
+<EN>Uab2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UBC2</ID>
+<CN>Ubc2</CN>
+<EN>Ubc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UCA2</ID>
+<CN>Uca2</CN>
+<EN>Uca2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_F</ID>
+<CN>f</CN>
+<EN>f</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ANGLE</ID>
+<CN>angle</CN>
+<EN>Angle</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_EEPROM</ID>
+<CN>EEPROM</CN>
+<EN>Eeprom</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_RAM</ID>
+<CN>RAM</CN>
+<EN>Ram</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_CLOCK</ID>
+<CN>时钟</CN>
+<EN>Clock</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_SETTING</ID>
+<CN>定值</CN>
+<EN>Settings</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_PROT_PRECISION</ID>
+<CN>保护精度系数</CN>
+<EN>Prot. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_MEAS_PRECISION</ID>
+<CN>测量精度系数</CN>
+<EN>Meas. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_SYSCFG</ID>
+<CN>系统设置</CN>
+<EN>System Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_DBGCFG</ID>
+<CN>工程配置</CN>
+<EN>Field Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_DIDOCONFIG</ID>
+<CN>开入开出定义</CN>
+<EN>DI/DO Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_DO_POWER</ID>
+<CN>24V电源</CN>
+<EN>24V Monitor</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_CONNECTION1</ID>
+<CN>控制回路断线1</CN>
+<EN>CTRL Circuit 
+Broken</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_CONNECTION2</ID>
+<CN>控制回路断线2</CN>
+<EN>CTRL2 Circuit</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ABNORMAL_EXECODE</ID>
+<CN>可执行代码</CN>
+<EN>Broken</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_COOL_STARTUP</ID>
+<CN>冷启动</CN>
+<EN>Cool Start</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_RESET_LOCAL</ID>
+<CN>面板复归</CN>
+<EN>Revert By Panel</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_RESET_DI</ID>
+<CN>开入信号复归</CN>
+<EN>Revert By DI.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_RESET_COMM</ID>
+<CN>通讯复归</CN>
+<EN>Revert By COM.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_SETTING</ID>
+<CN>修改定值</CN>
+<EN>Modify Settings </EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_EEPROM_INIT</ID>
+<CN>EEPROM1初始化</CN>
+<EN>Init. EEPROM</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_INTO_DEBUG</ID>
+<CN>进入调试状态</CN>
+<EN>Enter Debug</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RUN_OUTOF_DEBUG</ID>
+<CN>退出调试状态</CN>
+<EN>Exit Debug</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONTROL_CLOSE_REMOTE</ID>
+<CN>通讯合闸</CN>
+<EN>Close By COM.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONTROL_TRIP_REMOTE</ID>
+<CN>通讯跳闸</CN>
+<EN>Trip  By COM.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONTROL_TRIPFAIL</ID>
+<CN>跳闸失败</CN>
+<EN>Trip Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONTROL_CLOSEFAIL</ID>
+<CN>合闸失败</CN>
+<EN>Close  Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MOTOR_STARTUP_SUCCESS</ID>
+<CN>电机启动成功</CN>
+<EN>Motor Start 
+Success</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MOTOR_STARTUP_FAILURE</ID>
+<CN>电机启动失败</CN>
+<EN>Motor Start 
+Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MOTOR_STOP</ID>
+<CN>电机停机</CN>
+<EN>Motor Stop</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_ALL</ID>
+<CN>所有量显示</CN>
+<EN>All Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_PROT</ID>
+<CN>二次侧值</CN>
+<EN>Prot. Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_MEAS</ID>
+<CN>一次侧值</CN>
+<EN>Meas. Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_POWER</ID>
+<CN>电能量</CN>
+<EN>Energy Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_PHASE</ID>
+<CN>相角</CN>
+<EN>Phase Angle</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_STATUS</ID>
+<CN>状态显示</CN>
+<EN>Status Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_PULSE</ID>
+<CN>电能脉冲</CN>
+<EN>Energy  Impulse </EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_SIGNAL</ID>
+<CN>信号量</CN>
+<EN>Signal Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEASTYPE_ELSE</ID>
+<CN>其他</CN>
+<EN>Other Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_DIEX</ID>
+<CN>信号-扩展开入</CN>
+<EN>Spare DI</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_PROT</ID>
+<CN>信号-保护动作</CN>
+<EN>Prot. Action</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_PROTEX</ID>
+<CN>信号-扩展保护动作</CN>
+<EN>Spare Prot. Action</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_SELFCHKEX</ID>
+<CN>信号-扩展自检</CN>
+<EN>Spare Self-check</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_TOTAL</ID>
+<CN>信号-总信号</CN>
+<EN>Total  Signal </EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UAB1</ID>
+<CN>Uab1</CN>
+<EN>Uab1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UBC1</ID>
+<CN>Ubc1</CN>
+<EN>Ubc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UCA1</ID>
+<CN>Uca1</CN>
+<EN>Uca1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UA1</ID>
+<CN>Ua1</CN>
+<EN>Ua1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UB1</ID>
+<CN>Ub1</CN>
+<EN>Ub1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UC1</ID>
+<CN>Uc1</CN>
+<EN>Uc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UAB2</ID>
+<CN>Uab2</CN>
+<EN>Uab2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UBC2</ID>
+<CN>Ubc2</CN>
+<EN>Ubc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UCA2</ID>
+<CN>Uca2</CN>
+<EN>Uca2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UA2</ID>
+<CN>Ua2</CN>
+<EN>Ua2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UB2</ID>
+<CN>Ub2</CN>
+<EN>Ub2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_UC2</ID>
+<CN>Uc2</CN>
+<EN>Uc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U02</ID>
+<CN>3U02</CN>
+<EN>3U02</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U12</ID>
+<CN>U12</CN>
+<EN>U12</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U22</ID>
+<CN>U22</CN>
+<EN>U22</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U01</ID>
+<CN>3U01</CN>
+<EN>3U01</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U11</ID>
+<CN>U11</CN>
+<EN>U11</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PROT_U21</ID>
+<CN>U21</CN>
+<EN>U21</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UA1</ID>
+<CN>Ua1</CN>
+<EN>Ua1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UB1</ID>
+<CN>Ub1</CN>
+<EN>Ub1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UC1</ID>
+<CN>Uc1</CN>
+<EN>Uc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UA2</ID>
+<CN>Ua2</CN>
+<EN>UA2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UB2</ID>
+<CN>Ub2</CN>
+<EN>UB2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UC2</ID>
+<CN>Uc2</CN>
+<EN>UC2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UAB1</ID>
+<CN>Uab1</CN>
+<EN>Uab1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UBC1</ID>
+<CN>Ubc1</CN>
+<EN>Ubc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UCA1</ID>
+<CN>Uca1</CN>
+<EN>Uca1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UAB2</ID>
+<CN>Uab2</CN>
+<EN>Uab2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UBC2</ID>
+<CN>Ubc2</CN>
+<EN>Ubc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UCA2</ID>
+<CN>Uca2</CN>
+<EN>Uca2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_U01</ID>
+<CN>3U01</CN>
+<EN>3U01</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_U02</ID>
+<CN>3U02</CN>
+<EN>3U02</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_U1</ID>
+<CN>U1</CN>
+<EN>U1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_U2</ID>
+<CN>U2</CN>
+<EN>U2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PE</ID>
+<CN>有功电能</CN>
+<EN>PEH</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_QE</ID>
+<CN>无功电能</CN>
+<EN>QEH</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PE_L</ID>
+<CN>电能-有功电能</CN>
+<EN>LW(PEH)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PE_H</ID>
+<CN>电能-有功电能高位</CN>
+<EN>HW(PEH)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_QE_L</ID>
+<CN>电能-无功电能</CN>
+<EN>LW(QEH)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_QE_H</ID>
+<CN>电能-无功电能高位</CN>
+<EN>HW(QEH)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE1</ID>
+<CN>脉冲电度1</CN>
+<EN>Energy of Pulse1 </EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE2</ID>
+<CN>脉冲电度2</CN>
+<EN>Energy of Pulse2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE1_L</ID>
+<CN>脉冲-脉冲电度1</CN>
+<EN>LW(Kwh of  Pulse1 )</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE1_H</ID>
+<CN>脉冲-脉冲电度1高位</CN>
+<EN>HW(Kwh of  Pulse1)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE2_L</ID>
+<CN>脉冲-脉冲电度2</CN>
+<EN>LW(Kwh of  Pulse2)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PULSE2_H</ID>
+<CN>脉冲-脉冲电度2高位</CN>
+<EN>HW(Kwh of  Pulse2)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UAV1</ID>
+<CN>Uav1</CN>
+<EN>Uav1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_MEAS_UAV2</ID>
+<CN>Uav2</CN>
+<EN>Uav2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UA1</ID>
+<CN>P_Ua1</CN>
+<EN>Angle-Ua1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UB1</ID>
+<CN>P_Ub1</CN>
+<EN>Angle-Ub1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UC1</ID>
+<CN>P_Uc1</CN>
+<EN>Angle-Uc1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UA2</ID>
+<CN>P_Ua2</CN>
+<EN>Angle-Ua2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UB2</ID>
+<CN>P_Ub2</CN>
+<EN>Angle-Ub2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_PHS_UC2</ID>
+<CN>P_Uc2</CN>
+<EN>Angle-Uc2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_F</ID>
+<CN>f</CN>
+<EN>Frequency</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_DI</ID>
+<CN>信号-开入</CN>
+<EN>DI Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_DO</ID>
+<CN>信号-开出</CN>
+<EN>DO Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_SELFCHK</ID>
+<CN>状态-自检</CN>
+<EN>Self-check Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_LED</ID>
+<CN>状态-灯</CN>
+<EN>Led Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MEAS_ELSE_STATUS</ID>
+<CN>状态-运行状态</CN>
+<EN>Run Status</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATISTIC</ID>
+<CN>统计信息</CN>
+<EN>Statistic Data</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_MOTORRUNDAY</ID>
+<CN>运行时间（天）</CN>
+<EN>Run time(day)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_MOTORRUNHOUR</ID>
+<CN>运行时间（小时）</CN>
+<EN>Run time(hour)</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_TRIPTIMES</ID>
+<CN>跳闸次数</CN>
+<EN>Trip Count.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_CLOSETIMES</ID>
+<CN>合闸次数</CN>
+<EN>Close Count.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_MOTORSTARTUPTIMES</ID>
+<CN>电机起机次数</CN>
+<EN>StartUp Count.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_PROTACTTIMES</ID>
+<CN>保护动作次数</CN>
+<EN>P. Act. Count.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONTROL</ID>
+<CN>控制显示</CN>
+<EN>Control Disply</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATUS</ID>
+<CN>采样值显示</CN>
+<EN>Meas.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT</ID>
+<CN>报告显示</CN>
+<EN>Reports</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PRTSET</ID>
+<CN>定值设置</CN>
+<EN>Settings</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORTCLR</ID>
+<CN>清除报告</CN>
+<EN>Clear Reports</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSINFO</ID>
+<CN>装置信息</CN>
+<EN>System Info.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET</ID>
+<CN>装置设置</CN>
+<EN>System Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL</ID>
+<CN>工程选配</CN>
+<EN>Field Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEBUG</ID>
+<CN>装置调试</CN>
+<EN>Device Debug</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OTHER</ID>
+<CN>其他设置</CN>
+<EN>Other</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STA_MEAS</ID>
+<CN>采样值显示</CN>
+<EN>Meas. Value</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STA_LOOP</ID>
+<CN>循环显示</CN>
+<EN>Loop Display</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_CURRENT_ABL</ID>
+<CN>当前异常</CN>
+<EN>Present Abnor.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_ACT</ID>
+<CN>动作报告</CN>
+<EN>Act. Reprot</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_ABNORMAL</ID>
+<CN>异常报告</CN>
+<EN>Abnor.Report</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_DISOE</ID>
+<CN>开入报告</CN>
+<EN>DI  Report</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_RUN</ID>
+<CN>运行报告</CN>
+<EN>Run Report</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_CTRLSOE</ID>
+<CN>控制报告</CN>
+<EN>Ctrl. Report</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_STAT</ID>
+<CN>统计报告</CN>
+<EN>Stat. Report</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_STARTUP</ID>
+<CN>启动报告</CN>
+<EN>Startup Rep.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_ALL</ID>
+<CN>清除所有报告</CN>
+<EN>CLR All Reports</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_ACT</ID>
+<CN>清除动作报告</CN>
+<EN>CLR Action Rep.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_DISOE</ID>
+<CN>清除开入报告</CN>
+<EN>CLR DI Reports</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_ABNORMAL</ID>
+<CN>清除异常报告</CN>
+<EN>CLR Abnor. Rep.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_RUN</ID>
+<CN>清除运行报告</CN>
+<EN>CLR Run Rep.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_CTRLSOE</ID>
+<CN>清除控制报告</CN>
+<EN>CLR Ctrl. Rep.</EN>
+</Item>
+<Item>
+<ID>ID_STRING1_REPCLR_STARTUP</ID>
+<CN>清除启动报告</CN>
+<EN>CLR Startup </EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_TRIP</ID>
+<CN>清分合闸次数</CN>
+<EN>CLR Trips</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPCLR_RUNTIME</ID>
+<CN>清运行时间</CN>
+<EN>CLR Run Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_PWVALUE</ID>
+<CN>用户密码</CN>
+<EN>User Password</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_DITIMER</ID>
+<CN>去抖时间</CN>
+<EN>Di Filter Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_AO</ID>
+<CN>4～20mA输出</CN>
+<EN>4～20mA</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_DBG</ID>
+<CN>调试口设置</CN>
+<EN>Dbg Port Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_NET1</ID>
+<CN>通讯1设置</CN>
+<EN>Net1 Settings</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_NET2</ID>
+<CN>通讯2设置</CN>
+<EN>Net2 Settings</EN>
+</Item>
+<Item>
+<ID>ID_STRING_AO_1</ID>
+<CN>4～20mA输出</CN>
+<EN>4～20mA A</EN>
+</Item>
+<Item>
+<ID>ID_STRING_AO_K1</ID>
+<CN>4～20mA输出倍数</CN>
+<EN>4～20mA K</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_EXTERN_PULSE</ID>
+<CN>外部脉冲设置</CN>
+<EN>Pusle-in Setting</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_LED</ID>
+<CN>LED对应开入</CN>
+<EN>DI LED Cfg. </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_SCREENSAVE</ID>
+<CN>屏保时间</CN>
+<EN>Screen Saver</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CLOCK</ID>
+<CN>时钟设置</CN>
+<EN>Clock</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSSET_LANG</ID>
+<CN>语言选择</CN>
+<EN>Language</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL_PROTPRECIS</ID>
+<CN>保护精度系数</CN>
+<EN>Prot. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL_MEASPRECIS</ID>
+<CN>测量精度系数</CN>
+<EN>Meas. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL_MODEL</ID>
+<CN>工程配置</CN>
+<EN>Field Config</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL_DI</ID>
+<CN>开入预定义</CN>
+<EN>DI Predefine</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEMODEL_DO</ID>
+<CN>开出预定义</CN>
+<EN>DO Predefine</EN>
+</Item>
+<Item>
+<ID>ID_STRING_INIT_EEPROM</ID>
+<CN>恢复出厂设置</CN>
+<EN>Restore Default
+Settings</EN>
+</Item>
+<Item>
+<ID>ID_STRING_REPORT_TRACE</ID>
+<CN>调试信息</CN>
+<EN>Debug Info.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ENERGY</ID>
+<CN>电能设置</CN>
+<EN>Energy Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STAT</ID>
+<CN>统计信息设置</CN>
+<EN>STAT. Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SCREEN</ID>
+<CN>界面设置</CN>
+<EN>Screen Cfg.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_GENSOE</ID>
+<CN>生成SOE</CN>
+<EN>Generate SOE</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_CHECK</ID>
+<CN>开出检验</CN>
+<EN>Do Check</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DI_CHECK</ID>
+<CN>开入检验</CN>
+<EN>Di Check</EN>
+</Item>
+<Item>
+<ID>ID_STRING_AO_CHECK</ID>
+<CN>4～20mA输出</CN>
+<EN>4-20mA Output</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MAIN_VERSION</ID>
+<CN>马达控制器版本</CN>
+<EN>Controller Ver.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DISP_VERSION</ID>
+<CN>显示操作模块版本</CN>
+<EN>Display Version</EN>
+</Item>
+<Item>
+<ID>ID_STRING_YEAR</ID>
+<CN>年</CN>
+<EN>Year</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MONTH</ID>
+<CN>月</CN>
+<EN>Month</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DAY</ID>
+<CN>日</CN>
+<EN>Day</EN>
+</Item>
+<Item>
+<ID>ID_STRING_HOUR</ID>
+<CN>时</CN>
+<EN>Hour</EN>
+</Item>
+<Item>
+<ID>ID_STRING_MIN</ID>
+<CN>分</CN>
+<EN>Minute</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SEC</ID>
+<CN>秒</CN>
+<EN>Second</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMMFLT</ID>
+<CN>通讯故障</CN>
+<EN>Comm Fault</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CHECK_LINE</ID>
+<CN>检查连线</CN>
+<EN>Check the line!</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATUS_STOP</ID>
+<CN>停车</CN>
+<EN>Stopping</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATUS_START</ID>
+<CN>启动</CN>
+<EN>Running</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATUS_RUN</ID>
+<CN>运行</CN>
+<EN>Starting</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_GY</ID>
+<CN>GY-862B</CN>
+<EN>GY-862B</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_RT900V2Y90</ID>
+<CN>RT900V2-Y90</CN>
+<EN>TRT900V2Y90</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_ACX6300K04</ID>
+<CN>ACX6300K04</CN>
+<EN>ACX6300K04</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_PCK383 </ID>
+<CN>PCK-383 </CN>
+<EN>PCK-383 </EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_EXY1000</ID>
+<CN>EXY-1000</CN>
+<EN>EXT-1000</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_SAFE9361A</ID>
+<CN>SAFE9361A</CN>
+<EN>SAFE9361A</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_MCDB7WB862B</ID>
+<CN>WB-862B</CN>
+<EN>MCDB7WB862B</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_TYPE_RT900V2H60 </ID>
+<CN>RT900V2-H60 </CN>
+<EN>RT900V2-H60 </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_RT900V2H60 </ID>
+<CN>RT900V2-H60 </CN>
+<EN>RT900V2-H60 </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_MCDB7WB862B</ID>
+<CN>WB-862B PT并列</CN>
+<EN>MCDB7WB862B</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_SAFE9361A</ID>
+<CN>SAFE9361A PT并列</CN>
+<EN>SAFE9361A</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_PCK383 </ID>
+<CN>PCK-383 PT并列</CN>
+<EN>PCK-383 </EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_GY</ID>
+<CN>=苏工云枢=</CN>
+<EN>GY-862B PT Pair.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_RT900V2Y90</ID>
+<CN>RT900V2-Y90 </CN>
+<EN>RT900V2-Y90</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_EXY1000</ID>
+<CN>EXY-1000PT并列</CN>
+<EN>EXY1000</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SYSTEM_NAME_ACX6300K04</ID>
+<CN>ACX6300K04</CN>
+<EN>ACX6300K04 PT Pair.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICE_NAME</ID>
+<CN>软件版本：</CN>
+<EN>Soft No：</EN>
+</Item>
+<Item>
+<ID>ID_STRING_NOREPORT</ID>
+<CN>无报告</CN>
+<EN>No Reports</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_SUCCESS</ID>
+<CN>跳闸成功</CN>
+<EN>Act  Success</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_CLOSE_SUCCESS</ID>
+<CN>重合闸成功</CN>
+<EN>Close Success</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_TRIPFAIL</ID>
+<CN>继电器拒跳</CN>
+<EN>Trip Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_CLOSEFAIL</ID>
+<CN>继电器拒合</CN>
+<EN>Close Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_WARNING</ID>
+<CN>告警</CN>
+<EN>Warning</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_FAIL</ID>
+<CN>失败</CN>
+<EN>Fail</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ACT_RESULT_PT_PAIR</ID>
+<CN>PT并列</CN>
+<EN>PT Pair</EN>
+</Item>
+<Item>
+<ID>ID_STRING_UNITS</ID>
+<CN>Ω°</CN>
+<EN>Ω°</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMPILETIME</ID>
+<CN>编译时间</CN>
+<EN>Compile Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_LOADTIME</ID>
+<CN>加载时间</CN>
+<EN>Load Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STARTING_TIME</ID>
+<CN>启动用时</CN>
+<EN>StartUp
+Use Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STARTING_MAXI</ID>
+<CN>启动最大电流</CN>
+<EN>StartUp
+Max Current </EN>
+</Item>
+<Item>
+<ID>ID_STRING_STARTING_TIMES</ID>
+<CN>启动次数</CN>
+<EN>Times</EN>
+</Item>
+<Item>
+<ID>ID_STRING_STATIS_MOTORRUNTIME</ID>
+<CN>运行时间</CN>
+<EN>Run Time</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMM_MONITOR</ID>
+<CN>通讯端口监视</CN>
+<EN>Com. Monitor</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMM_NET1</ID>
+<CN>NET1统计数据</CN>
+<EN>Net1 Stat.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMM_NET2</ID>
+<CN>NET2统计数据</CN>
+<EN>Net2 Stat.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_COMM_PULSE</ID>
+<CN>脉冲统计数据</CN>
+<EN>GPS Stat.</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEDEBUG_PRECISION_AUTO</ID>
+<CN>精度系数自动</CN>
+<EN>Gains Auto </EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEDEBUG_MEASPRECIS_AUTO</ID>
+<CN>测量精度系数</CN>
+<EN>Meas. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEDEBUG_PROTPRECIS_AUTO</ID>
+<CN>保护精度系数</CN>
+<EN>Prot. Gains</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DEVICEDEBUG_COMMMONITOR</ID>
+<CN>通讯端口监视</CN>
+<EN>Comm Montior</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO1</ID>
+<CN>开出1</CN>
+<EN>DO1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO2</ID>
+<CN>开出2</CN>
+<EN>DO2</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO3</ID>
+<CN>开出3</CN>
+<EN>DO3</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO4</ID>
+<CN>开出4</CN>
+<EN>DO4</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OPEN</ID>
+<CN>分</CN>
+<EN>OFF</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CLOSE</ID>
+<CN>合</CN>
+<EN>ON</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OPERATING</ID>
+<CN>操作中...</CN>
+<EN>Operating...</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OPERATION_SUCCESS</ID>
+<CN>操作成功</CN>
+<EN>Operate Success</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OPERATION_FAILURE</ID>
+<CN>操作失败</CN>
+<EN>Operate Failure</EN>
+</Item>
+<Item>
+<ID>ID_STRING_OPERATION_CONFIRM</ID>
+<CN>操作确认</CN>
+<EN>Operate Confirm</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RESET_CONFIRM</ID>
+<CN>确认复归？</CN>
+<EN>Signal Reset
+Confirm?</EN>
+</Item>
+<Item>
+<ID>ID_STRING_RESTART_CONFIRM</ID>
+<CN>确认重启动？</CN>
+<EN>Restart Confirm?</EN>
+</Item>
+<Item>
+<ID>ID_STRING_NOMEAS</ID>
+<CN>无测量显示！</CN>
+<EN>No Meas. Data!</EN>
+</Item>
+<Item>
+<ID>ID_STRING_TRACE_ERROR</ID>
+<CN>ERR</CN>
+<EN>ERR</EN>
+</Item>
+<Item>
+<ID>ID_STRING_TRACE_WARNING</ID>
+<CN>WAN</CN>
+<EN>WAN</EN>
+</Item>
+<Item>
+<ID>ID_STRING_TRACE_INFO</ID>
+<CN>INF</CN>
+<EN>INF</EN>
+</Item>
+<Item>
+<ID>ID_STRING_TRACE_NONE</ID>
+<CN> </CN>
+<EN> </EN>
+</Item>
+<Item>
+<ID>ID_STRING_NEW_PW</ID>
+<CN>新密码</CN>
+<EN>New Password</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ERR_OVERRANGE</ID>
+<CN>数值越界</CN>
+<EN>Data
+Overrange </EN>
+</Item>
+<Item>
+<ID>ID_STRING_CONFIRM</ID>
+<CN>确认修改？</CN>
+<EN>Confirm Modify</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ERR_TIME</ID>
+<CN>时钟信息错误</CN>
+<EN>Clock Time ERR</EN>
+</Item>
+<Item>
+<ID>ID_STRING_ERR_PASSWORD</ID>
+<CN>密码错误！</CN>
+<EN>Password ERR!</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_ON2OFF</ID>
+<CN>合 -&gt; 分</CN>
+<EN>1-&gt; 0</EN>
+</Item>
+<Item>
+<ID>ID_STRING_DO_OFF2ON</ID>
+<CN>分 -&gt; 合</CN>
+<EN>0 -&gt; 1</EN>
+</Item>
+<Item>
+<ID>ID_STRING_NO_ABNORMAL</ID>
+<CN>没有异常</CN>
+<EN>No Abnormal</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CLOCKTIME</ID>
+<CN>当前时间</CN>
+<EN>Now Clocktime</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PTDX</ID>
+<CN>PT断线</CN>
+<EN>PTDX</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_CLOSE</ID>
+<CN>投合</CN>
+<EN>Close Enable</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_BH2</ID>
+<CN>两表法</CN>
+<EN>Two Way</EN>
+</Item>
+<Item>
+<ID>ID_STRING_SETVAL_BH3</ID>
+<CN>三表法</CN>
+<EN>Three Way</EN>
+</Item>
+<Item>
+<ID>ID_STRING_CT_MODE</ID>
+<CN>CT接线方式选择</CN>
+<EN>CT Line Mode</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_YY</ID>
+<CN>PT－YY接线</CN>
+<EN>PT－YY</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_VV</ID>
+<CN>PT－VV接线</CN>
+<EN>PT－VV</EN>
+</Item>
+<Item>
+<ID>ID_STRING_PT_MODE</ID>
+<CN>PT接线方式选择</CN>
+<EN>PT Line Mode</EN>
+</Item>
+</String>
+<Icon>
+<Item>
+<ID>ID_ICON_F</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_E</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_D</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_C</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_B</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_A</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_CIRCLE_FILL</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_CIRCLE_EMPTY</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_LEFT</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_CLOSE</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_OPEN</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_TRUE</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_FALSE</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_RIGHT</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_DOWN</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_UP</ID>
+<width>8</width>
+<height>8</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_INFO</ID>
+<width>16</width>
+<height>16</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+<Item>
+<ID>ID_ICON_WARN</ID>
+<width>16</width>
+<height>16</height>
+<BMP>ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 00 00 00 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 00 00 00 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 f0 fb ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 ff ff ff 00 </BMP>
+</Item>
+</Icon>
+</Resource>

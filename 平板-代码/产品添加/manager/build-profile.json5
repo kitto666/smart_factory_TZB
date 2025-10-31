@@ -1,0 +1,40 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:\\Users\\ranzh\\.ohos\\config\\openharmony\\auto_ohos_default_manager_com.archermind.padindustry.cer",
+          "storePassword": "0000001B9FD24BA6F70A039FEE876F20DA5079656363B9A175BD2B0BC478BAAF03D2C5080C5357B1AE68F1",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BBD3F4AE7D423834ECDAC4664973551ADCC481AC3D13C902D8E337B3C646D6BC27519F3930A4B6E",
+          "profile": "C:\\Users\\ranzh\\.ohos\\config\\openharmony\\auto_ohos_default_manager_com.archermind.padindustry.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\ranzh\\.ohos\\config\\openharmony\\auto_ohos_default_manager_com.archermind.padindustry.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 10,
+        "compatibleSdkVersion": 10
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

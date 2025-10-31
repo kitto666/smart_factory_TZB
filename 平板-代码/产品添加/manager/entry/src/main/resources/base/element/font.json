@@ -1,0 +1,12 @@
+{
+  "float": [
+    {
+      "name": "font_size_primary",
+      "value": "35fp"
+    },
+    {
+      "name": "font_size_secondary",
+      "value": "18fp"
+    }
+  ]
+}
